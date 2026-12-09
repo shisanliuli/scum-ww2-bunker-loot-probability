@@ -1,0 +1,11 @@
+Asset	OriginalProbability	NewProbability	UnchangedPropertiesSha256	OriginalInitialDamage	OriginalRandomDamage	OriginalInitialUsage	OriginalRandomUsage	OriginalQuantity
+SCUM/Content/ConZ_Files/Items/SpawnerPresets2/Buildings/WW2_Bunker/Examine_AmmoBox.uasset	9	80	765AED38FBCAC659FC54A69331751DECCA6E3509099715839F26F871D4689978	10	20	10	20	(inherited)
+SCUM/Content/ConZ_Files/Items/SpawnerPresets2/Buildings/WW2_Bunker/Examine_CardBox.uasset	15	80	765AED38FBCAC659FC54A69331751DECCA6E3509099715839F26F871D4689978	20	30	20	30	(inherited)
+SCUM/Content/ConZ_Files/Items/SpawnerPresets2/Buildings/WW2_Bunker/Examine_Crate_Green_Big.uasset	9	80	765AED38FBCAC659FC54A69331751DECCA6E3509099715839F26F871D4689978	20	50	20	50	(inherited)
+SCUM/Content/ConZ_Files/Items/SpawnerPresets2/Buildings/WW2_Bunker/Examine_Crate_Green_Small.uasset	9	80	765AED38FBCAC659FC54A69331751DECCA6E3509099715839F26F871D4689978	20	50	20	50	(inherited)
+SCUM/Content/ConZ_Files/Items/SpawnerPresets2/Buildings/WW2_Bunker/Examine_Crate_Tarp_Camo.uasset	9	80	AE528C95A7CF1212A46EAD3BF41A410B8077BCAD466713F7B47ACCA742DAB28C	20	50	20	50	Max=2
+SCUM/Content/ConZ_Files/Items/SpawnerPresets2/Buildings/WW2_Bunker/Examine_Crate_Tarp.uasset	12	80	AE528C95A7CF1212A46EAD3BF41A410B8077BCAD466713F7B47ACCA742DAB28C	20	50	20	50	Max=2
+SCUM/Content/ConZ_Files/Items/SpawnerPresets2/Buildings/WW2_Bunker/Examine_Crate.uasset	15	80	AE528C95A7CF1212A46EAD3BF41A410B8077BCAD466713F7B47ACCA742DAB28C	20	50	20	50	Max=2
+SCUM/Content/ConZ_Files/Items/SpawnerPresets2/Buildings/WW2_Bunker/Examine_Metal_Locker.uasset	15	80	765AED38FBCAC659FC54A69331751DECCA6E3509099715839F26F871D4689978	20	50	20	50	(inherited)
+SCUM/Content/ConZ_Files/Items/SpawnerPresets2/Buildings/WW2_Bunker/Examine_Trash.uasset	15	80	ED85D36121ABB2D420F9F3C0F384ED708889DBEE79C74525D0CBB1A6C672E19D	50	40	50	40	(inherited)
+SCUM/Content/ConZ_Files/Items/SpawnerPresets2/Buildings/WW2_Bunker/World_Shelf.uasset	20	80	765AED38FBCAC659FC54A69331751DECCA6E3509099715839F26F871D4689978	20	30	20	30	(inherited)
